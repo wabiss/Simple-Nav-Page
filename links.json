@@ -548,6 +548,12 @@
         "url": "https://pika.art/",
         "desc": "AI视频创作工具",
         "data-desc": "AI 视频创作平台，Pika Labs，支持文字与图片生成短视频"
+      },
+      {
+        "title": "muse",
+        "url": "https://muse.ai/",
+        "desc": "",
+        "intranet": "https://muse.ai/"
       }
     ]
   },
