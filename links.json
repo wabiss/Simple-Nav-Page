@@ -241,6 +241,12 @@
         "url": "https://cftunnel.tgwy.eu.org/",
         "desc": "监控",
         "intranet": "https://cftunnel.tgwy.eu.org/"
+      },
+      {
+        "title": "ipv64",
+        "url": "https://ipv64.net/",
+        "desc": "",
+        "intranet": "https://ipv64.net/"
       }
     ]
   },
