@@ -453,6 +453,12 @@
         "url": "https://game.splicate.com/server",
         "desc": "容器",
         "intranet": "https://game.splicate.com/server"
+      },
+      {
+        "title": "pulsarcloud",
+        "url": "https://console.pulsarcloud.xyz/dashboard",
+        "desc": "容器",
+        "intranet": "https://console.pulsarcloud.xyz/dashboard"
       }
     ]
   },
