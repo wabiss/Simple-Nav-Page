@@ -441,6 +441,12 @@
         "title": "nodewave",
         "url": "https://dash.nodewave.in/services/cmuofki3t000q2o3v71bpm4hs",
         "desc": "容器"
+      },
+      {
+        "title": "nodaroo",
+        "url": "https://free.nodaroo.com/servers",
+        "desc": "容器",
+        "intranet": "https://free.nodaroo.com/servers"
       }
     ]
   },
