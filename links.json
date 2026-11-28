@@ -447,6 +447,12 @@
         "url": "https://free.nodaroo.com/servers",
         "desc": "容器",
         "intranet": "https://free.nodaroo.com/servers"
+      },
+      {
+        "title": "splicate",
+        "url": "https://game.splicate.com/server",
+        "desc": "容器",
+        "intranet": "https://game.splicate.com/server"
       }
     ]
   },
