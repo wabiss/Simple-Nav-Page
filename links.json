@@ -459,6 +459,12 @@
         "url": "https://console.pulsarcloud.xyz/dashboard",
         "desc": "容器",
         "intranet": "https://console.pulsarcloud.xyz/dashboard"
+      },
+      {
+        "title": "vexlo",
+        "url": "https://vexlo.cloud/",
+        "desc": "容器",
+        "intranet": "https://vexlo.cloud/"
       }
     ]
   },
