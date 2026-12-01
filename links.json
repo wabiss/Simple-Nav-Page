@@ -465,6 +465,12 @@
         "url": "https://vexlo.cloud/",
         "desc": "容器",
         "intranet": "https://vexlo.cloud/"
+      },
+      {
+        "title": "codetech",
+        "url": "https://tech-code.dev/",
+        "desc": "容器",
+        "intranet": "https://tech-code.dev/"
       }
     ]
   },
