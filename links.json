@@ -471,6 +471,12 @@
         "url": "https://tech-code.dev/",
         "desc": "容器",
         "intranet": "https://tech-code.dev/"
+      },
+      {
+        "title": "synteq",
+        "url": "https://cloud.synteq.com/apps",
+        "desc": "容器",
+        "intranet": "https://cloud.synteq.com/apps"
       }
     ]
   },
