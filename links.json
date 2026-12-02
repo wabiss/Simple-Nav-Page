@@ -477,6 +477,12 @@
         "url": "https://cloud.synteq.com/apps",
         "desc": "容器",
         "intranet": "https://cloud.synteq.com/apps"
+      },
+      {
+        "title": "shipzo",
+        "url": "https://shipzo.tech/",
+        "desc": "容器",
+        "intranet": "https://shipzo.tech/"
       }
     ]
   },
