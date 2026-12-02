@@ -483,6 +483,12 @@
         "url": "https://shipzo.tech/",
         "desc": "容器",
         "intranet": "https://shipzo.tech/"
+      },
+      {
+        "title": "craftinghosting",
+        "url": "https://panel.craftinghosting.free/",
+        "desc": "容器",
+        "intranet": "https://panel.craftinghosting.free/"
       }
     ]
   },
