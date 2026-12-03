@@ -519,6 +519,12 @@
         "url": "https://zenavo.app/",
         "desc": "容器",
         "intranet": "https://zenavo.app/"
+      },
+      {
+        "title": "cmopartners",
+        "url": "https://studio.cmopartners.co/hosting",
+        "desc": "容器",
+        "intranet": "https://studio.cmopartners.co/hosting"
       }
     ]
   },
