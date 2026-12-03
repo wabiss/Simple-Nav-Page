@@ -519,6 +519,12 @@
         "url": "https://console.xhostd.com/",
         "desc": "容器",
         "intranet": "https://console.xhostd.com/"
+      },
+      {
+        "title": "zenavo",
+        "url": "https://zenavo.app/",
+        "desc": "容器",
+        "intranet": "https://zenavo.app/"
       }
     ]
   },
