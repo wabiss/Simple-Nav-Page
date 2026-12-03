@@ -531,6 +531,12 @@
         "url": "https://code.onebit.ng/apps",
         "desc": "容器",
         "intranet": "https://code.onebit.ng/apps"
+      },
+      {
+        "title": "novadeploy",
+        "url": "https://app.novadeploy.tech/",
+        "desc": "容器",
+        "intranet": "https://app.novadeploy.tech/"
       }
     ]
   },
