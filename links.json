@@ -489,6 +489,12 @@
         "url": "https://panel.craftinghosting.free/",
         "desc": "容器",
         "intranet": "https://panel.craftinghosting.free/"
+      },
+      {
+        "title": "gh0stdc",
+        "url": "https://panel.gh0stdc.com/",
+        "desc": "容器",
+        "intranet": "https://panel.gh0stdc.com/"
       }
     ]
   },
