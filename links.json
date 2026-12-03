@@ -543,6 +543,12 @@
         "url": "https://cloud.xdpxi.dev/dashboard",
         "desc": "容器",
         "intranet": "https://cloud.xdpxi.dev/dashboard"
+      },
+      {
+        "title": "craftopics",
+        "url": "https://panel.craftopics.online/server",
+        "desc": "容器",
+        "intranet": "https://panel.craftopics.online/server"
       }
     ]
   },
