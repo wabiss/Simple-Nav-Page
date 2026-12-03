@@ -537,6 +537,12 @@
         "url": "https://app.novadeploy.tech/",
         "desc": "容器",
         "intranet": "https://app.novadeploy.tech/"
+      },
+      {
+        "title": "xdpxi",
+        "url": "https://cloud.xdpxi.dev/dashboard",
+        "desc": "容器",
+        "intranet": "https://cloud.xdpxi.dev/dashboard"
       }
     ]
   },
