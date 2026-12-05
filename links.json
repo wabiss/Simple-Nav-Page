@@ -555,6 +555,12 @@
         "url": "https://panel.blazehost.cloud/server",
         "desc": "容器",
         "intranet": "https://panel.blazehost.cloud/server"
+      },
+      {
+        "title": "stratahost",
+        "url": "https://stratahost.xyz/",
+        "desc": "容器",
+        "intranet": "https://stratahost.xyz/"
       }
     ]
   },
