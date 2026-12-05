@@ -561,6 +561,12 @@
         "url": "https://stratahost.xyz/",
         "desc": "容器",
         "intranet": "https://stratahost.xyz/"
+      },
+      {
+        "title": "thunderhosting",
+        "url": "https://manager.thunderhosting.com/",
+        "desc": "容器",
+        "intranet": "https://manager.thunderhosting.com/"
       }
     ]
   },
