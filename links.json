@@ -567,6 +567,12 @@
         "url": "https://manager.thunderhosting.com/",
         "desc": "容器",
         "intranet": "https://manager.thunderhosting.com/"
+      },
+      {
+        "title": "qubblix",
+        "url": "https://qubblix.com/",
+        "desc": "容器",
+        "intranet": "https://qubblix.com/"
       }
     ]
   },
