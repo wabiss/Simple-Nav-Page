@@ -573,6 +573,12 @@
         "url": "https://qubblix.com/",
         "desc": "容器",
         "intranet": "https://qubblix.com/"
+      },
+      {
+        "title": "nexaclouds",
+        "url": "https://app.nexaclouds.online/",
+        "desc": "容器",
+        "intranet": "https://app.nexaclouds.online/"
       }
     ]
   },
