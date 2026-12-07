@@ -585,6 +585,12 @@
         "url": "https://app.dockhold.eu/dashboard/apps",
         "desc": "容器",
         "intranet": "https://app.dockhold.eu/dashboard/apps"
+      },
+      {
+        "title": "deplexo",
+        "url": "https://deplexo.com/apps",
+        "desc": "容器",
+        "intranet": "https://deplexo.com/apps"
       }
     ]
   },
