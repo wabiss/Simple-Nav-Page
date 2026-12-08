@@ -591,6 +591,12 @@
         "url": "https://deplexo.com/apps",
         "desc": "容器",
         "intranet": "https://deplexo.com/apps"
+      },
+      {
+        "title": "hostrauz",
+        "url": "https://hostrauz.shop/dashboard#p",
+        "desc": "容器",
+        "intranet": "https://hostrauz.shop/dashboard#p"
       }
     ]
   },
