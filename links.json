@@ -597,6 +597,12 @@
         "url": "https://hostrauz.shop/dashboard#p",
         "desc": "容器",
         "intranet": "https://hostrauz.shop/dashboard#p"
+      },
+      {
+        "title": "botbasis",
+        "url": "https://panel.botbasis.nl/server",
+        "desc": "容器",
+        "intranet": "https://panel.botbasis.nl/server"
       }
     ]
   },
