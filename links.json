@@ -591,6 +591,12 @@
         "url": "https://panel.botbasis.nl/server",
         "desc": "容器",
         "intranet": "https://panel.botbasis.nl/server"
+      },
+      {
+        "title": "jadehosting",
+        "url": "https://jadehosting.app/dashboard",
+        "desc": "容器",
+        "intranet": "https://jadehosting.app/dashboard"
       }
     ]
   },
