@@ -534,9 +534,9 @@
       },
       {
         "title": "craftopics",
-        "url": "https://panel.craftopics.online/server",
+        "url": "https://cloud.craftopics.online/dashboard",
         "desc": "容器",
-        "intranet": "https://panel.craftopics.online/server"
+        "intranet": "https://cloud.craftopics.online/dashboard"
       },
       {
         "title": "blazehost",
