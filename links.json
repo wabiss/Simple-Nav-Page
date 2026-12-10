@@ -597,6 +597,12 @@
         "url": "https://jadehosting.app/dashboard",
         "desc": "容器",
         "intranet": "https://jadehosting.app/dashboard"
+      },
+      {
+        "title": "wayhost",
+        "url": "https://panel.wayhost.cc.cd/",
+        "desc": "容器",
+        "intranet": "https://panel.wayhost.cc.cd/"
       }
     ]
   },
