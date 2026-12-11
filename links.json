@@ -603,6 +603,12 @@
         "url": "https://app.reverhost.com/apps",
         "desc": "容器",
         "intranet": "https://app.reverhost.com/apps"
+      },
+      {
+        "title": "gamehost",
+        "url": "https://panel.gamehost.kr/server",
+        "desc": "容器",
+        "intranet": "https://panel.gamehost.kr/server"
       }
     ]
   },
