@@ -597,6 +597,12 @@
         "url": "https://panel.wayhost.cc.cd/",
         "desc": "容器",
         "intranet": "https://panel.wayhost.cc.cd/"
+      },
+      {
+        "title": "reverhost",
+        "url": "https://app.reverhost.com/apps",
+        "desc": "容器",
+        "intranet": "https://app.reverhost.com/apps"
       }
     ]
   },
