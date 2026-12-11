@@ -609,6 +609,12 @@
         "url": "https://panel.gamehost.kr/server",
         "desc": "容器",
         "intranet": "https://panel.gamehost.kr/server"
+      },
+      {
+        "title": "joytree",
+        "url": "https://joytree.site/dashboard",
+        "desc": "容器",
+        "intranet": "https://joytree.site/dashboard"
       }
     ]
   },
