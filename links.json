@@ -615,6 +615,12 @@
         "url": "https://joytree.site/dashboard",
         "desc": "容器",
         "intranet": "https://joytree.site/dashboard"
+      },
+      {
+        "title": "solare",
+        "url": "https://me.solare.cc/",
+        "desc": "容器",
+        "intranet": "https://me.solare.cc/"
       }
     ]
   },
