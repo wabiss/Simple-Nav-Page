@@ -621,6 +621,12 @@
         "url": "https://me.solare.cc/",
         "desc": "容器",
         "intranet": "https://me.solare.cc/"
+      },
+      {
+        "title": "hosting2030",
+        "url": "https://console.hosting2030.com/",
+        "desc": "容器",
+        "intranet": "https://console.hosting2030.com/"
       }
     ]
   },
