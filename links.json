@@ -627,6 +627,12 @@
         "url": "https://console.hosting2030.com/",
         "desc": "容器",
         "intranet": "https://console.hosting2030.com/"
+      },
+      {
+        "title": "dokwe",
+        "url": "https://dokwe.com/projects",
+        "desc": "容器",
+        "intranet": "https://dokwe.com/projects"
       }
     ]
   },
