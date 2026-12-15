@@ -645,6 +645,12 @@
         "url": "https://nanpod.com/dashboard",
         "desc": "容器",
         "intranet": "https://nanpod.com/dashboard"
+      },
+      {
+        "title": "onpod",
+        "url": "https://console.onpod.ai/",
+        "desc": "容器",
+        "intranet": "https://console.onpod.ai/"
       }
     ]
   },
