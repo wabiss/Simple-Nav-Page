@@ -639,6 +639,12 @@
         "url": "https://panel.nothinghost.net/server",
         "desc": "容器",
         "intranet": "https://panel.nothinghost.net/server"
+      },
+      {
+        "title": "nanpod",
+        "url": "https://nanpod.com/dashboard",
+        "desc": "容器",
+        "intranet": "https://nanpod.com/dashboard"
       }
     ]
   },
