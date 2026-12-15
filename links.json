@@ -633,6 +633,12 @@
         "url": "https://dokwe.com/projects",
         "desc": "容器",
         "intranet": "https://dokwe.com/projects"
+      },
+      {
+        "title": "nothinghost",
+        "url": "https://panel.nothinghost.net/server",
+        "desc": "容器",
+        "intranet": "https://panel.nothinghost.net/server"
       }
     ]
   },
