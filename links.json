@@ -651,6 +651,12 @@
         "url": "https://console.onpod.ai/",
         "desc": "容器",
         "intranet": "https://console.onpod.ai/"
+      },
+      {
+        "title": "cloudexa",
+        "url": "https://cloudexa.dev/hosting",
+        "desc": "容器",
+        "intranet": "https://cloudexa.dev/hosting"
       }
     ]
   },
