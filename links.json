@@ -663,6 +663,12 @@
         "url": "https://forgeserver.app/dashboard",
         "desc": "容器",
         "intranet": "https://forgeserver.app/dashboard"
+      },
+      {
+        "title": "depthcloud",
+        "url": "https://billing.depthcloud.online/services",
+        "desc": "容器",
+        "intranet": "https://billing.depthcloud.online/services"
       }
     ]
   },
