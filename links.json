@@ -657,6 +657,12 @@
         "url": "https://billing.depthcloud.online/services",
         "desc": "容器",
         "intranet": "https://billing.depthcloud.online/services"
+      },
+      {
+        "title": "mcplambda",
+        "url": "https://app.mcplambda.io/dashboard",
+        "desc": "容器",
+        "intranet": "https://app.mcplambda.io/dashboard"
       }
     ]
   },
