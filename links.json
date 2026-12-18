@@ -657,12 +657,6 @@
         "url": "https://app.mcplambda.io/dashboard",
         "desc": "容器",
         "intranet": "https://app.mcplambda.io/dashboard"
-      },
-      {
-        "title": "jataicloud",
-        "url": "https://jataicloud.com.br/apps",
-        "desc": "容器",
-        "intranet": "https://jataicloud.com.br/apps"
       }
     ]
   },
