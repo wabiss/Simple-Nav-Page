@@ -657,6 +657,12 @@
         "url": "https://app.mcplambda.io/dashboard",
         "desc": "容器",
         "intranet": "https://app.mcplambda.io/dashboard"
+      },
+      {
+        "title": "hoskes",
+        "url": "https://cloud.hoskes.com/projects",
+        "desc": "容器",
+        "intranet": "https://cloud.hoskes.com/projects"
       }
     ]
   },
