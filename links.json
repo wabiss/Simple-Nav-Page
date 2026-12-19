@@ -663,6 +663,12 @@
         "url": "https://cloud.hoskes.com/projects",
         "desc": "容器",
         "intranet": "https://cloud.hoskes.com/projects"
+      },
+      {
+        "title": "cloudvea",
+        "url": "https://cloudvea.com/teams",
+        "desc": "容器",
+        "intranet": "https://cloudvea.com/teams"
       }
     ]
   },
