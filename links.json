@@ -657,6 +657,12 @@
         "url": "https://cloudvea.com/teams",
         "desc": "容器",
         "intranet": "https://cloudvea.com/teams"
+      },
+      {
+        "title": "dexohost",
+        "url": "https://dexohost.com/dashboard/",
+        "desc": "容器",
+        "intranet": "https://dexohost.com/dashboard/"
       }
     ]
   },
