@@ -663,6 +663,12 @@
         "url": "https://dexohost.com/dashboard/",
         "desc": "容器",
         "intranet": "https://dexohost.com/dashboard/"
+      },
+      {
+        "title": "lla",
+        "url": "https://apps.lla.ma/dashboard",
+        "desc": "容器",
+        "intranet": "https://apps.lla.ma/dashboard"
       }
     ]
   },
