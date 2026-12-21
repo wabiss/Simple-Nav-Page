@@ -669,6 +669,12 @@
         "url": "https://voltzzflow.com/en/sites",
         "desc": "容器",
         "intranet": "https://voltzzflow.com/en/sites"
+      },
+      {
+        "title": "netzcloud",
+        "url": "https://netzcloud.online/dashboard",
+        "desc": "容器",
+        "intranet": "https://netzcloud.online/dashboard"
       }
     ]
   },
