@@ -675,6 +675,12 @@
         "url": "https://netzcloud.online/dashboard",
         "desc": "容器",
         "intranet": "https://netzcloud.online/dashboard"
+      },
+      {
+        "title": "flulex VPS",
+        "url": "https://flulex.com.tr/sunucu",
+        "desc": "容器",
+        "intranet": "https://flulex.com.tr/sunucu"
       }
     ]
   },
