@@ -688,6 +688,12 @@
         "url": "https://cheapcheaphosting.com/dashboard",
         "desc": "容器",
         "intranet": "https://cheapcheaphosting.com/dashboard"
+      },
+      {
+        "title": "zxhostinger",
+        "url": "https://zxhostinger.manus.space/dashboard",
+        "desc": "容器",
+        "intranet": "https://zxhostinger.manus.space/dashboard"
       }
     ]
   },
