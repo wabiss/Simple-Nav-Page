@@ -539,12 +539,6 @@
         "intranet": "https://qubblix.com/"
       },
       {
-        "title": "nexaclouds",
-        "url": "https://app.nexaclouds.online/",
-        "desc": "容器",
-        "intranet": "https://app.nexaclouds.online/"
-      },
-      {
         "title": "dockhold",
         "url": "https://app.dockhold.eu/dashboard/apps",
         "desc": "容器",
