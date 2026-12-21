@@ -693,12 +693,6 @@
         "url": "https://cheapcheaphosting.com/dashboard",
         "desc": "容器",
         "intranet": "https://cheapcheaphosting.com/dashboard"
-      },
-      {
-        "title": "dado",
-        "url": "https://app.dado.cloud/deploys",
-        "desc": "容器",
-        "intranet": "https://app.dado.cloud/deploys"
       }
     ]
   },
