@@ -681,6 +681,12 @@
         "url": "https://flulex.com.tr/sunucu",
         "desc": "容器",
         "intranet": "https://flulex.com.tr/sunucu"
+      },
+      {
+        "title": "wingscore",
+        "url": "https://wingscore.fr/servers",
+        "desc": "容器",
+        "intranet": "https://wingscore.fr/servers"
       }
     ]
   },
