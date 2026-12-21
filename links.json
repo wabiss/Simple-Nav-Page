@@ -687,6 +687,12 @@
         "url": "https://wingscore.fr/servers",
         "desc": "容器",
         "intranet": "https://wingscore.fr/servers"
+      },
+      {
+        "title": "cheapcheaphosting",
+        "url": "https://cheapcheaphosting.com/dashboard",
+        "desc": "容器",
+        "intranet": "https://cheapcheaphosting.com/dashboard"
       }
     ]
   },
