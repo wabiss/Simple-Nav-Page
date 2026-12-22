@@ -694,6 +694,12 @@
         "url": "https://zxhostinger.manus.space/dashboard",
         "desc": "容器",
         "intranet": "https://zxhostinger.manus.space/dashboard"
+      },
+      {
+        "title": "opencard",
+        "url": "https://cloud.opencard.uk/",
+        "desc": "容器",
+        "intranet": "https://cloud.opencard.uk/"
       }
     ]
   },
